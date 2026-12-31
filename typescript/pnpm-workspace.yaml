@@ -7,3 +7,4 @@ packages:
 
 onlyBuiltDependencies:
   - '@zkochan/fuse-native'
+trustLockfile: true
